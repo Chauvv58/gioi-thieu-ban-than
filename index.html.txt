@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới thiệu bản thân - Sinh viên CNTT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Trần Châu</h1>
+        <p class="subtitle">Sinh viên ngành Công nghệ Thông tin · K66</p>
+      </div>
+      <nav class="nav">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#ky-nang">Kỹ năng</a>
+        <a href="#hoc-tap">Học tập</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="gioi-thieu" class="card hero">
+      <img
+        src="avatar.jpg"
+        alt="Ảnh chân dung sinh viên ngành Công nghệ Thông tin"
+        class="avatar"
+      />
+      <div>
+        <h2>Xin chào!</h2>
+        <p>
+          Mình là sinh viên năm nhất ngành Công nghệ Thông tin, quan tâm đến
+          lập trình web, mạng máy tính và an toàn thông tin. Trang cá nhân này
+          được xây dựng bằng HTML5 và CSS thuần cho bài thực hành mở rộng B1.
+        </p>
+        <p class="links">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>·</span>
+          <a href="https://utc.edu.vn" target="_blank" rel="noopener noreferrer">UTC</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="ky-nang" class="card">
+      <h2>Kỹ năng &amp; sở thích</h2>
+      <ul>
+        <li>Xây dựng giao diện web cơ bản với HTML5, CSS3 và bố cục responsive.</li>
+        <li>Thực hành cấu hình mạng cơ bản trên Cisco Packet Tracer.</li>
+        <li>Kiểm tra mạng, chứng chỉ TLS và đọc log bằng DevTools.</li>
+        <li>Tìm hiểu điện toán đám mây (IaaS, PaaS, SaaS) và bảo mật tài khoản.</li>
+      </ul>
+    </section>
+
+    <section id="hoc-tap" class="card">
+      <h2>Quá trình học tập</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Giai đoạn</th>
+              <th>Nội dung / Học phần</th>
+              <th>Trạng thái</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2026 - Nay</td>
+              <td>Nhập môn ngành Công nghệ Thông tin</td>
+              <td>Đang hoàn thành</td>
+            </tr>
+            <tr>
+              <td>2026</td>
+              <td>Thực hành Web, Packet Tracer &amp; GitHub Pages</td>
+              <td>Đang triển khai</td>
+            </tr>
+            <tr>
+              <td>Sắp tới</td>
+              <td>Cấu trúc dữ liệu &amp; Lập trình hướng đối tượng</td>
+              <td>Dự kiến</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="lien-he" class="card">
+      <h2>Liên hệ</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="ten">Họ và tên</label>
+        <input id="ten" name="ten" type="text" placeholder="Nhập họ tên của bạn" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="ten@example.com" required />
+
+        <label for="loi-nhan">Lời nhắn</label>
+        <textarea id="loi-nhan" name="loi-nhan" rows="4" placeholder="Nội dung cần trao đổi..." required></textarea>
+
+        <button type="submit">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Trần Châu · Lưu trữ trên GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
